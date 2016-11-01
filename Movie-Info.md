@@ -1,4 +1,3 @@
-Movie Info
 ==============
 By Kim Bratzel 2014
 --------------
